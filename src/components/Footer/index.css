@@ -1,0 +1,230 @@
+.footer {
+  background: linear-gradient(135deg, #0f172a 0%, #1a1a2e 100%);
+  color: #fff;
+  padding: 80px 60px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background pattern */
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image:
+    radial-gradient(circle at 20% 80%, rgba(255, 107, 53, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(247, 147, 30, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Container */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* Sections */
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-logo {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  background: linear-gradient(45deg, #FF6B35, #F7931E, #FFD23F);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Headings */
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #FFFFFF;
+  position: relative;
+}
+
+.footer-section h3::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 30px;
+  height: 2px;
+  background: linear-gradient(45deg, #FF6B35, #F7931E);
+  border-radius: 1px;
+}
+
+/* Text */
+.footer-section p {
+  margin-bottom: 10px;
+  color: #CBD5E1;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Social Links */
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.social-links a {
+  color: #CBD5E1;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  position: relative;
+  padding-left: 25px;
+}
+
+.social-links a::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  transition: all 0.3s ease;
+  color: #FF6B35;
+}
+
+.social-links a:hover {
+  color: #FF6B35;
+  transform: translateX(10px);
+}
+
+.social-links a:hover::before {
+  color: #F7931E;
+  transform: scale(1.2);
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 107, 53, 0.2);
+  margin-top: 50px;
+  padding-top: 25px;
+  font-size: 14px;
+  color: #94A3B8;
+  position: relative;
+  z-index: 2;
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+/* Newsletter signup (if needed) */
+.footer-newsletter {
+  margin-top: 20px;
+}
+
+.footer-newsletter input {
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 107, 53, 0.3);
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #FFFFFF;
+  font-size: 14px;
+  width: 200px;
+  margin-right: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.footer-newsletter input::placeholder {
+  color: #94A3B8;
+}
+
+.footer-newsletter input:focus {
+  outline: none;
+  border-color: #FF6B35;
+  box-shadow: 0 0 0 2px rgba(255, 107, 53, 0.2);
+}
+
+.footer-newsletter button {
+  padding: 12px 20px;
+  background: linear-gradient(45deg, #FF6B35, #F7931E);
+  border: none;
+  border-radius: 25px;
+  color: #FFFFFF;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.footer-newsletter button:hover {
+  background: linear-gradient(45deg, #F7931E, #FF6B35);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer {
+    padding: 60px 20px 30px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .social-links {
+    align-items: center;
+  }
+
+  .footer-newsletter {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-newsletter input {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+.social-links a:hover {
+  color: #FF6B35;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #1e293b;
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .social-links {
+    align-items: center;
+  }
+}

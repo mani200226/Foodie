@@ -1,0 +1,291 @@
+.experience {
+  padding: 100px 60px;
+  background: linear-gradient(135deg, #16213e 0%, #0f172a 100%);
+  color: #E2E8F0;
+  position: relative;
+  overflow: hidden;
+}
+
+.experience::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: radial-gradient(circle at 25% 25%, rgba(255, 107, 53, 0.05) 0%, transparent 50%),
+                    radial-gradient(circle at 75% 75%, rgba(247, 147, 30, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.experience-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.experience-images {
+  flex: 1;
+  position: relative;
+  max-width: 550px;
+}
+
+.experience-images img {
+  width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  transition: all 0.4s ease;
+}
+
+.img1 {
+  width: 85%;
+  height: 350px;
+  position: relative;
+  z-index: 2;
+}
+
+.img2 {
+  width: 65%;
+  height: 250px;
+  position: absolute;
+  bottom: -30px;
+  right: 0;
+  border: 4px solid #16213e;
+  z-index: 1;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.experience-images:hover .img1 {
+  transform: scale(1.02) rotate(-1deg);
+}
+
+.experience-images:hover .img2 {
+  transform: scale(1.02) rotate(1deg);
+}
+
+.experience-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.experience-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+
+.experience-content p {
+  font-size: 18px;
+  color: #CBD5E1;
+  margin-bottom: 40px;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.experience-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 16px 32px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.btn:hover::before {
+  left: 100%;
+}
+
+.primary {
+  background: linear-gradient(45deg, #FF6B35, #F7931E);
+  color: #FFFFFF;
+  box-shadow: 0 8px 25px rgba(255, 107, 53, 0.4);
+}
+
+.primary:hover {
+  background: linear-gradient(45deg, #F7931E, #FF6B35);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 35px rgba(255, 107, 53, 0.5);
+}
+
+.secondary {
+  background: transparent;
+  border: 2px solid #FF6B35;
+  color: #FF6B35;
+  position: relative;
+}
+
+.secondary::before {
+  background: linear-gradient(45deg, #FF6B35, #F7931E);
+}
+
+.secondary:hover {
+  background: linear-gradient(45deg, #FF6B35, #F7931E);
+  color: #FFFFFF;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(255, 107, 53, 0.4);
+}
+
+@media (max-width: 1024px) {
+  .experience-container {
+    gap: 60px;
+  }
+
+  .experience-content h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience {
+    padding: 80px 20px;
+  }
+
+  .experience-container {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .experience-images {
+    width: 100%;
+  }
+
+  .img1 {
+    width: 100%;
+    height: 280px;
+  }
+
+  .img2 {
+    display: none;
+  }
+
+  .experience-content {
+    text-align: center;
+  }
+
+  .experience-content h2 {
+    font-size: 32px;
+  }
+
+  .experience-content p {
+    font-size: 16px;
+  }
+
+  .experience-buttons {
+    justify-content: center;
+  }
+
+  .btn {
+    flex: 1;
+    min-width: 200px;
+  }
+}
+
+.experience-content h2 {
+  font-size: 34px;
+  margin-bottom: 18px;
+  color: #FFFFFF;
+}
+
+.experience-content p {
+  font-size: 16px;
+  color: #94A3B8; /* softer text like image */
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.experience-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+/* Button base */
+.btn {
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+/* Primary (amber like image) */
+.primary {
+  background: #F59E0B; /* amber */
+  color: #000;
+}
+
+.primary:hover {
+  background: #D97706;
+}
+
+/* Secondary */
+.secondary {
+  background: transparent;
+  border: 1.5px solid #F59E0B;
+  color: #F59E0B;
+}
+
+.secondary:hover {
+  background: #F59E0B;
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .experience {
+    padding: 50px 20px;
+  }
+
+  .experience-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .experience-images {
+    max-width: 100%;
+  }
+
+  .img1 {
+    width: 100%;
+    height: 240px;
+  }
+
+  .img2 {
+    display: none;
+  }
+
+  .experience-buttons {
+    justify-content: center;
+  }
+}
